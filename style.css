@@ -1,0 +1,60 @@
+body{
+    background: #e0e0e0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+Carte de visite{
+    width: 500px;
+    height: 250px;
+    background-color: blue;
+    display: flex;
+    box-shadow: 0 4px 15px rgba(0,0,0,0,0.2);
+    border-radius: 5px;
+    overflow: hidden;
+}
+info{
+    width: 70;
+    padding: auto;
+    box-sizing: border-box;
+}
+h1{
+    margin: 0;
+    font-size: 25px;
+    color:red;
+}
+poste{
+    color: black;
+    margin: 5px 0 25px 0;
+    font-weight: 600;
+}
+contact p{
+    margin: 8px 0;
+    font-size: 13px;
+    color: bisque;
+}
+logo{
+    width: 40;
+    background: #1E3A8A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+logo span{
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    border: 3px solid white;
+    padding: 10px 15px;
+}
+@media print{
+    body{
+        background-color: white;
+    }
+    Carte de visite {
+        box-shadow: none;
+    }
+}

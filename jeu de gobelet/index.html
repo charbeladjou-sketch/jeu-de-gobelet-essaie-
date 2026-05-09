@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeu des Gobelets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎲 Jeu des Gobelets</h1>
+  <p>Choisis un gobelet pour trouver la boule !</p>
+
+  <div class="gobelets">
+    <button class="gobelet" onclick="choisir(1)">Gobelet 1</button>
+    <button class="gobelet" onclick="choisir(2)">Gobelet 2</button>
+    <button class="gobelet" onclick="choisir(3)">Gobelet 3</button>
+  </div>
+
+  <p id="message"></p>
+  <p>Score Joueur: <span id="scoreJoueur">0</span> | Score Ordinateur: <span id="scoreOrdi">0</span></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

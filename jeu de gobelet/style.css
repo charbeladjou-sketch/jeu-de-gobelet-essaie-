@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f9;
+  color: #333;
+}
+
+h1 {
+  color: #007BFF;
+}
+
+.gobelets {
+  margin: 20px;
+}
+
+.gobelet {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.gobelet:hover {
+  transform: scale(1.1);
+  background: #0056b3;
+}
+
+#message {
+  font-weight: bold;
+  margin-top: 20px;
+}
